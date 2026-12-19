@@ -1,3 +1,4 @@
+
 {
   "name": "festival-pixel",
   "version": "0.24.0",
@@ -13,8 +14,8 @@
     "@capacitor/core": "latest"
   },
   "devDependencies": {
-  "@capacitor/cli": "latest",
-  "typescript": "latest"
-}
+    "@capacitor/cli": "latest",
+    "typescript": "latest"
   }
 }
+
