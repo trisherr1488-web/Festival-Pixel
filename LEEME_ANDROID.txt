@@ -1,0 +1,34 @@
+FESTIVAL PIXEL BETA 0.24 - PROYECTO BASE PARA ANDROID
+
+IMPORTANTE
+Este ZIP contiene el juego web actual dentro de www/index.html y la configuración inicial de Capacitor.
+Todavía NO contiene la carpeta android/ ni un APK. Android Studio/Gradle deben generarlos en una computadora.
+
+REQUISITOS
+- Computadora Windows, macOS o Linux.
+- Node.js compatible con la versión de Capacitor instalada (consulta https://capacitorjs.com/docs/getting-started/environment-setup).
+- Android Studio y Android SDK.
+
+PASOS (Windows: abrir PowerShell dentro de esta carpeta)
+1. Instala dependencias:
+   npm install
+2. Crea el proyecto nativo Android:
+   npx cap add android
+3. Sincroniza los archivos:
+   npx cap sync android
+4. Abre Android Studio:
+   npx cap open android
+5. Espera a que termine Gradle Sync.
+6. Para una APK de prueba: Build > Build Bundle(s) / APK(s) > Build APK(s).
+7. Para una APK de distribución: Build > Generate Signed Bundle / APK > APK > crea/selecciona una clave de firma > Release > Finish.
+
+La APK de prueba suele quedar en:
+android/app/build/outputs/apk/debug/app-debug.apk
+La APK firmada suele quedar en:
+android/app/build/outputs/apk/release/
+
+No pierdas el archivo de clave de firma (.jks) ni sus contraseñas: serán necesarios para actualizar la misma aplicación.
+
+Para cambios posteriores en www/index.html, ejecuta:
+   npx cap sync android
+Y vuelve a compilar desde Android Studio.
